@@ -1,0 +1,102 @@
+/* Background Halaman: Abu sangat muda (#F8F9FA) */
+body {
+    background-color: #F8F9FA !important;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #374151;
+}
+
+/* Header Card: Marun tua (#7F1D1D) + Border bawah merah (#DC2626) */
+.card-header-custom {
+    background-color: #7F1D1D !important;
+    color: #FFFFFF !important;
+    border-bottom: 4px solid #DC2626 !important;
+    border-top-left-radius: 12px !important;
+    border-top-right-radius: 12px !important;
+}
+
+/* Logo & Teks Instansi */
+.logo-instansi {
+    max-height: 75px;
+    width: auto;
+    object-fit: contain;
+}
+
+.judul-aplikasi {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+    letter-spacing: 0.5px;
+}
+
+.subjudul-aplikasi {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+/* Card Form: Putih Murni (#FFFFFF) */
+.card-custom {
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Label Form */
+.form-label-custom {
+    color: #374151 !important;
+    font-weight: 500;
+    font-size: 0.92rem;
+    margin-bottom: 6px;
+}
+
+/* Form Input & Select */
+.form-control-custom, .form-select-custom {
+    background-color: #FFFFFF;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    color: #1F2937;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Efek Focus saat User Klik Input (Aksen Merah Tipis) */
+.form-control-custom:focus, .form-select-custom:focus {
+    border-color: #DC2626 !important;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15) !important;
+    outline: none;
+}
+
+/* Tombol Simpan Data Tamu: Merah Mencolok (#DC2626) */
+.btn-simpan {
+    background-color: #DC2626 !important;
+    color: #FFFFFF !important;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease;
+}
+
+/* Hover Tombol: Lebih Gelap (#B91C1C) */
+.btn-simpan:hover {
+    background-color: #B91C1C !important;
+    color: #FFFFFF !important;
+}
+
+.btn-simpan:active {
+    transform: scale(0.99);
+}
+
+/* Alert Berhasil: Merah Lembut Konsisten */
+.alert-custom-success {
+    background-color: #FEF2F2 !important;
+    border: 1px solid #FECACA !important;
+    color: #7F1D1D !important;
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 12px 16px;
+}
